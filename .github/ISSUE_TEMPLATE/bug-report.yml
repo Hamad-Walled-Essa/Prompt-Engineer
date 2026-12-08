@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible issue with a skill, package, or documentation.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets, private prompts, personal data, or confidential customer information.
+  - type: input
+    id: area
+    attributes:
+      label: Affected area
+      placeholder: prompt-builder, prompt-evaluator, packaging, documentation
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Safe reproduction steps
+      description: Remove confidential text and credentials before submitting.
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language and environment
+      placeholder: Arabic or English; ChatGPT or other compatible host
+    validations:
+      required: false

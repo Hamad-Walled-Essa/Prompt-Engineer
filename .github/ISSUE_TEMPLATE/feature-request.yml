@@ -1,0 +1,36 @@
+name: Feature request
+description: Propose a useful, general-purpose improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Describe the problem without private or confidential data.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and tradeoffs
+    validations:
+      required: false
+  - type: dropdown
+    id: language
+    attributes:
+      label: Primary language
+      options:
+        - Arabic
+        - English
+        - Both
+        - Other
+    validations:
+      required: true

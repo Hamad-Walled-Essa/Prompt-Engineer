@@ -1,0 +1,36 @@
+{
+  "brand": "TNSC",
+  "project": "prompt-engineer",
+  "palette_source": "Colors provided directly by the user for this logo version.",
+  "colors": {
+    "background": {
+      "hex": "#2D4B72",
+      "rgb": {
+        "r": 45,
+        "g": 75,
+        "b": 114
+      }
+    },
+    "angle_bracket": {
+      "hex": "#99C03C",
+      "rgb": {
+        "r": 153,
+        "g": 192,
+        "b": 60
+      }
+    },
+    "dash": {
+      "hex": "#EEC357",
+      "rgb": {
+        "r": 238,
+        "g": 195,
+        "b": 87
+      }
+    }
+  },
+  "icon_components": [
+    "navy circular background",
+    "green left angle bracket (<)",
+    "gold horizontal dash (-)"
+  ]
+}

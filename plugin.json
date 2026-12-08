@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prompt-engineer",
+  "version": "0.1.0",
+  "description": "A bilingual, model-aware prompt engineering toolkit for creating, improving, evaluating, and securing reusable prompts.",
+  "author": {
+    "name": "Prompt Engineer Project Maintainers"
+  },
+  "license": "MIT",
+  "keywords": [
+    "prompt-engineering",
+    "prompt-optimization",
+    "context-engineering",
+    "evaluation",
+    "arabic",
+    "english"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Prompt Engineer",
+        "shortDescription": "Build and improve prompts",
+        "longDescription": "Create, analyze, improve, adapt, and evaluate reusable AI prompts in Arabic or English. Includes focused workflows for prompt creation, refinement, context design, evaluation, conversion, and safety review. Prompt Quality Score is a model-estimated rubric, not a benchmark or a guarantee of model performance. The skills-only release does not execute prompts against external models or run automated model tests.",
+        "developerName": "Prompt Engineer Project Maintainers",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Create a clear reusable prompt from this goal: [describe your goal].",
+          "Review this prompt without changing it and give me an estimated PQS: [paste prompt].",
+          "Improve this prompt for my target model and explain the changes: [paste prompt]."
+        ],
+        "brandColor": "#2D4B72",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      }
+    }
+  }
+}

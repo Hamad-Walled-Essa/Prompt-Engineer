@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">TNSC prompt-engineer logo</title>
+  <desc id="desc">A navy circle containing a green left angle bracket and a gold horizontal dash.</desc>
+  <path d="M 512 154 A 358 358 0 1 1 512 870 A 358 358 0 1 1 512 154 Z" fill="#2D4B72" />
+  <path d="M 496 386 L 348 512 L 496 638" fill="none" stroke="#99C03C" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 537 483 H 701 Q 706 483 706 488 V 536 Q 706 541 701 541 H 537 Q 532 541 532 536 V 488 Q 532 483 537 483 Z" fill="#EEC357" />
+</svg>

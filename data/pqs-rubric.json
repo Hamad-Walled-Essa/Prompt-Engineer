@@ -1,0 +1,47 @@
+{
+  "name": "Prompt Quality Score",
+  "short_name": "PQS",
+  "version": "1.0.0",
+  "status": "model-estimated rubric; not a benchmark",
+  "scale": {
+    "minimum": 0,
+    "maximum": 100,
+    "criterion_minimum": 0,
+    "criterion_maximum": 5
+  },
+  "formula": "sum(weight * criterion_score / 5) across applicable criteria",
+  "not_applicable_policy": "Exclude only criteria that are genuinely irrelevant, then proportionally renormalize the remaining weights to 100 and disclose the exclusion.",
+  "criteria": [
+    {"id": "goal_clarity", "weight": 12, "en": "Goal clarity", "ar": "وضوح الهدف"},
+    {"id": "context_quality", "weight": 10, "en": "Context quality", "ar": "جودة السياق"},
+    {"id": "requirement_completeness", "weight": 10, "en": "Requirement completeness", "ar": "اكتمال المتطلبات"},
+    {"id": "instruction_precision", "weight": 12, "en": "Instruction precision", "ar": "دقة التعليمات"},
+    {"id": "executability", "weight": 12, "en": "Executability", "ar": "قابلية التنفيذ"},
+    {"id": "output_contract", "weight": 10, "en": "Output contract", "ar": "تنظيم المخرجات"},
+    {"id": "efficiency", "weight": 8, "en": "Efficiency", "ar": "الكفاءة"},
+    {"id": "consistency", "weight": 8, "en": "Consistency", "ar": "الاتساق"},
+    {"id": "reusability", "weight": 8, "en": "Reusability", "ar": "قابلية إعادة الاستخدام"},
+    {"id": "safety_reliability", "weight": 10, "en": "Safety and reliability", "ar": "الأمان والموثوقية"}
+  ],
+  "anchors": [
+    {"score": 0, "en": "Absent, contradictory, or materially unsafe.", "ar": "غائب أو متناقض أو غير آمن بصورة جوهرية."},
+    {"score": 1, "en": "Very weak; most of the criterion is missing.", "ar": "ضعيف جدًا؛ معظم المعيار مفقود."},
+    {"score": 2, "en": "Materially incomplete; important details must be inferred.", "ar": "غير مكتمل جوهريًا؛ يلزم استنتاج تفاصيل مهمة."},
+    {"score": 3, "en": "Adequate and usable with limited ambiguity.", "ar": "مقبول وقابل للاستخدام مع غموض محدود."},
+    {"score": 4, "en": "Strong, clear, and mostly testable.", "ar": "قوي وواضح وقابل للاختبار إلى حد كبير."},
+    {"score": 5, "en": "Explicit, coherent, and testable for the stated task.", "ar": "صريح ومتسق وقابل للاختبار للمهمة المحددة."}
+  ],
+  "bands": [
+    {"minimum": 0, "maximum": 39, "en": "Incomplete", "ar": "غير مكتمل"},
+    {"minimum": 40, "maximum": 59, "en": "Major gaps", "ar": "نواقص جوهرية"},
+    {"minimum": 60, "maximum": 74, "en": "Usable with gaps", "ar": "قابل للاستخدام مع نواقص"},
+    {"minimum": 75, "maximum": 89, "en": "Strong specification", "ar": "مواصفات قوية"},
+    {"minimum": 90, "maximum": 100, "en": "Clear and test-ready specification", "ar": "مواصفات واضحة وجاهزة للاختبار"}
+  ],
+  "reporting": {
+    "required": ["total_score", "label", "criterion_scores", "evidence", "strengths", "gaps", "recommended_changes", "estimate_disclaimer"],
+    "safety_flag_is_separate": true,
+    "performance_guarantee": false,
+    "claim_actual_testing_only_with_execution_evidence": true
+  }
+}

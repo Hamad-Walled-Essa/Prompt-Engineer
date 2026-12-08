@@ -1,0 +1,19 @@
+# Python development artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated packages
+*.zip
+dist/
+build/
+
+# Local environment and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
